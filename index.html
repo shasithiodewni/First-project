@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechHub Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">TechHub</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#pricing">Price List</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <section id="home" class="banner">
+        <h1 class="animated-title">Welcome to TechHub Electronics</h1>
+        <p>Your one-stop shop for modern tech gadgets!</p>
+    </section>
+
+    
+    <section id="products" class="container">
+        <h2>Featured Products</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=200&h=200&fit=crop" alt="Smartphone">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=200&h=200&fit=crop" alt="Laptop">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200&h=200&fit=crop" alt="Smartwatch">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=200&h=200&fit=crop" alt="Headphones">
+            <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=200&h=200&fit=crop" alt="Tablet">
+        </div>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Why Choose Us?</h2>
+        <ul>
+            <li>Free Islandwide Delivery</li>
+            <li>1-Year Official Warranty</li>
+            <li>24/7 Customer Support</li>
+            <li>Easy Return Policy</li>
+        </ul>
+    </section>
+
+    
+    <section id="pricing" class="container">
+        <h2>Product Price List</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Product Item</th>
+                    <th>Category</th>
+                    <th>Price ($)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Pro Smartphone</td>
+                    <td>Mobile</td>
+                    <td>799</td>
+                </tr>
+                <tr>
+                    <td>Ultra Laptop</td>
+                    <td>Computers</td>
+                    <td>1200</td>
+                </tr>
+                <tr>
+                    <td>Wireless Headphones</td>
+                    <td>Audio</td>
+                    <td>150</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+   
+    <section id="contact" class="container">
+        <h2>Special Discount</h2>
+        <button id="discountBtn" onclick="applyDiscount()">Claim Coupon Code</button>
+        <p id="discountMessage"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
